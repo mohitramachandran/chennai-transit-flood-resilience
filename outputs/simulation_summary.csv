@@ -1,0 +1,7 @@
+network,climate,expected_yearly_loss_%,years_with_disruption_%,loss_in_a_disruption_year_%,1_in_20_year_loss_%,1_in_100_year_loss_%
+with walking links,+0%,12.32,21.8,56.5,58.2,68.9
+with walking links,+10%,13.21,23.3,56.7,58.7,69.8
+with walking links,+25%,14.94,26.3,56.8,64.3,70.5
+without walking links,+0%,35.94,21.8,64.0,64.7,72.8
+without walking links,+10%,36.51,23.3,64.1,65.0,74.8
+without walking links,+25%,37.61,26.3,64.2,69.7,77.1

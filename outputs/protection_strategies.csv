@@ -1,0 +1,5 @@
+strategy,stations,expected_yearly_loss_%,loss_reduction_vs_no_protection_%
+Greedy optimisation,Mambalam; Guindy Metro; Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro; Egmore Metro; Chintadaripet,8.33,32.4
+Most central (exposed only),Chennai Fort; Perambur; Chennai Park; Chennai Egmore; Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro,10.46,15.1
+Most exposed (highest flood chance),Chennai Park; Chennai Egmore; Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro; Mambalam; Chintadaripet,8.41,31.8
+Exposure x centrality,Chennai Park; Chennai Egmore; Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro; Mambalam; Chintadaripet,8.41,31.8

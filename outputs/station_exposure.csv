@@ -1,0 +1,143 @@
+stop_id,stop_name,mode,betweenness,n_points,n_severe,max_depth_in,nearest_m,hazard_5yr,hazard_25yr,hazard_100yr,return_period_yr,annual_chance,in_coverage,exposure
+SRR-MPK,Chennai Park,suburban,0.3020454801305865,0,0,,,high,high,high,5.0,0.2,True,high
+SRR-MS,Chennai Egmore,suburban,0.2692187324102218,0,0,,,moderate,high,high,5.0,0.2,True,high
+CMRL-104,Puratchi Thalaivar Dr.M.G.Ramachandran Central Metro,metro,0.2592705167173252,0,0,,,moderate,high,high,5.0,0.2,True,high
+SRR-MBM,Mambalam,suburban,0.23912754699988745,2,1,60.0,27.069403457616595,none,none,none,,,True,high
+SRR-MCPT,Chintadaripet,suburban,0.1801418439716312,0,0,,,high,high,high,5.0,0.2,True,high
+SRR-VJM,Vyasarpadi Jeeva,suburban,0.16008105369807496,0,0,,,moderate,high,high,5.0,0.2,True,high
+SRR-MKAK,Mundakakanni Amman Koil,suburban,0.132725430597771,0,0,,,moderate,moderate,high,5.0,0.2,True,high
+SRR-MAS,Chennai Central Suburban,suburban,0.11185410334346504,0,0,,,high,high,high,5.0,0.2,True,high
+CMRL-106,Lic,metro,0.10790273556231002,0,0,,,moderate,moderate,high,5.0,0.2,True,high
+CMRL-202,Egmore Metro,metro,0.10253292806484295,0,0,,,moderate,high,high,5.0,0.2,True,high
+CMRL-113,Guindy Metro,metro,0.09422492401215805,2,1,15.0,227.29626799678175,low,low,moderate,100.0,0.01,True,high
+SRR-KTPM,Kotturpuram,suburban,0.08206686930091185,0,0,,,high,high,high,5.0,0.2,True,high
+SRR-INDR,Indra Nagar,suburban,0.05552178318135764,2,0,7.0,81.63132269918907,moderate,high,high,5.0,0.2,True,high
+CMRL-210,Koyambedu,metro,0.03667679837892603,0,0,,,moderate,moderate,moderate,5.0,0.2,True,high
+SRR-MN,Minambakkam,suburban,0.030800405268490372,1,1,35.0,185.0759354945875,low,low,low,,,True,high
+CMRL-116,Meenambakkam Metro,metro,0.02988855116514691,1,1,35.0,272.3044242888938,none,none,none,,,True,high
+SRR-TRMN,Taramani,suburban,0.028166160081053698,10,4,29.0,57.53215913800062,none,low,low,,,True,high
+CMRL-214,Ashok Nagar,metro,0.025329280648429583,13,5,21.0,130.324653495618,low,low,low,,,True,high
+SRR-PCW,Perambur Carriage Works,suburban,0.3027164246313183,0,0,,,low,low,low,,,True,low
+SRR-VLK,Villivakkam,suburban,0.2867420916357087,0,0,,,none,low,low,,,True,low
+SRR-ABU,Ambattur,suburban,0.2618518518518519,0,0,,,none,none,none,,,True,low
+SRR-WST,Washermanpet,suburban,0.25341326128560177,0,0,,,none,none,none,,,True,low
+SRR-MSB,Chennai Beach Jn.,suburban,0.22534841832714167,0,0,,,none,none,low,,,True,low
+SRR-RPM,Royapuram,suburban,0.22271417313970504,0,0,,,none,none,none,,,True,low
+SRR-WCN,Wimco Nagar,suburban,0.16210739614994932,0,0,,,none,none,none,,,True,low
+SRR-KOK,Korukkupet,suburban,0.1536980749746707,0,0,,,low,low,low,,,True,low
+SRR-TNP,Tondiarpet,suburban,0.14305977710233028,0,0,,,low,low,low,,,True,low
+SRR-MKK,Kodambakkam,suburban,0.13319092648879885,0,0,,,low,low,low,,,True,low
+CMRL-101,Washermenpet Metro,metro,0.12836879432624113,0,0,,,low,low,low,,,True,low
+SRR-SP,Saidapet,suburban,0.11692952831250703,0,0,,,low,low,none,,,True,low
+CMRL-149,Thiyagaraya College Metro,metro,0.11104356636271528,0,0,,,none,low,low,,,True,low
+CMRL-148,Tondiarpet Metro,metro,0.1006079027355623,0,0,,,none,none,none,,,True,low
+CMRL-109,Teynampet,metro,0.09148936170212765,0,0,,,none,low,low,,,True,low
+CMRL-147,New Washermenpet Metro,metro,0.0900709219858156,0,0,,,none,none,none,,,True,low
+CMRL-114,Arignar Anna Alandur,metro,0.08409321175278621,0,0,,,none,none,none,,,True,low
+CMRL-205,Pachaiyappa,metro,0.08399189463019249,0,0,,,none,low,none,,,True,low
+CMRL-111,Saidapet Metro,metro,0.08176291793313069,0,0,,,none,none,low,,,True,low
+CMRL-146,Tollgate Metro,metro,0.07943262411347517,0,0,,,none,none,none,,,True,low
+SRR-KTBR,Kasturba Nagar,suburban,0.06889564336372847,0,0,,,low,low,low,,,True,low
+CMRL-145,Kaladipet Metro,metro,0.06879432624113475,0,0,,,none,none,none,,,True,low
+CMRL-143,Thiruvotriyur Metro,metro,0.05835866261398176,0,0,,,none,low,low,,,True,low
+CMRL-142,Wimco Nagar Metro,metro,0.051367781155015196,0,0,,,low,low,low,,,True,low
+SRR-PZA,Palavantangal,suburban,0.03961499493414387,0,0,,,none,low,low,,,True,low
+CMRL-115,Nanganallur Road,metro,0.03890577507598784,0,0,,,none,none,none,,,True,low
+CMRL-215,Ekkattuthangal,metro,0.03718338399189463,0,0,,,none,low,low,,,True,low
+CMRL-211,Puratchi Thalaivi Dr.J.Jayalalithaa Cmbt Metro,metro,0.03130699088145896,0,0,,,none,none,low,,,True,low
+SRR-KOTR,Korattur,suburban,0.011246200607902735,0,0,,,none,low,low,,,True,low
+CMRL-217,St.Thomas Mount,metro,0.00303951367781155,0,0,,,none,low,low,,,True,low
+SRR-PVM,Pattaravakkam,suburban,0.0029381965552178315,0,0,,,low,low,low,,,True,low
+SRR-PEW,Perambur Loco Works,suburban,0.0,0,0,,,low,low,low,,,True,low
+SRR-MSF,Chennai Fort,suburban,0.3457131599684791,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+SRR-PER,Perambur,suburban,0.3147979286277159,0,0,,,none,low,moderate,100.0,0.01,True,moderate
+SRR-GDY,Guindy,suburban,0.2520961386918834,1,0,6.0,175.8035507458229,none,none,low,,,True,moderate
+SRR-MPKT,Chennai Park Town,suburban,0.19148936170212766,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+SRR-BBQ,Basin Bridge Jn.,suburban,0.17315096251266462,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+SRR-MCPK,Chepauk,suburban,0.1685916919959473,0,0,,,low,high,high,25.0,0.04,True,moderate
+SRR-MTCN,Tiruvallikeni,suburban,0.15683890577507598,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+SRR-MLHS,Light House,suburban,0.1448834853090172,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+SRR-MSC,Chennai Chetpat,suburban,0.14393054148373297,0,0,,,low,high,high,25.0,0.04,True,moderate
+SRR-NBK,Nungambakkam,suburban,0.13845941686367216,0,0,,,low,moderate,high,25.0,0.04,True,moderate
+SRR-VOC,Voc Nagar,suburban,0.13242147922998987,0,0,,,low,low,moderate,100.0,0.01,True,moderate
+SRR-TVT,Tiruvottiyur,suburban,0.12188449848024316,0,0,,,none,low,moderate,100.0,0.01,True,moderate
+SRR-MTMY,Thirumayilai,suburban,0.12036474164133738,0,0,,,none,low,moderate,100.0,0.01,True,moderate
+CMRL-105,Government Estate,metro,0.1138804457953394,0,0,,,low,low,moderate,100.0,0.01,True,moderate
+CMRL-103,High Court,metro,0.11306990881458966,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+SRR-MNDY,Mandaveli,suburban,0.1078014184397163,0,0,,,none,low,moderate,100.0,0.01,True,moderate
+CMRL-102,Mannadi,metro,0.10729483282674772,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+CMRL-107,Thousand Lights,metro,0.10202634245187436,0,0,,,low,low,moderate,100.0,0.01,True,moderate
+CMRL-108,Ag-Dms,metro,0.09655521783181358,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+CMRL-204,Kilpauk,metro,0.09513677811550152,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+SRR-GWYR,Greenways Road,suburban,0.0950354609929078,0,0,,,none,low,moderate,100.0,0.01,True,moderate
+CMRL-203,Nehru Park,metro,0.09067882472137791,0,0,,,low,low,moderate,100.0,0.01,True,moderate
+CMRL-110,Nandanam,metro,0.08652482269503546,0,0,,,low,low,moderate,100.0,0.01,True,moderate
+CMRL-112,Little Mount,metro,0.07922998986828773,0,0,,,low,low,high,100.0,0.01,True,moderate
+CMRL-206,Shenoy Nagar,metro,0.07274569402228977,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+CMRL-207,Anna Nagar East,metro,0.06149949341438703,0,0,,,low,moderate,high,25.0,0.04,True,moderate
+SRR-STM,St. Thomas Mount,suburban,0.051367781155015196,1,0,7.0,266.2539293376385,none,none,low,,,True,moderate
+CMRL-208,Anna Nagar Tower,metro,0.050759878419452883,0,0,,,low,moderate,high,25.0,0.04,True,moderate
+CMRL-209,Thirumangalam,metro,0.0425531914893617,0,0,,,none,low,moderate,100.0,0.01,True,moderate
+SRR-TYMR,Tiruvanmiyur,suburban,0.04194528875379939,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+CMRL-212,Arumbakkam,metro,0.026342451874366766,0,0,,,low,moderate,moderate,25.0,0.04,True,moderate
+CMRL-213,Vadapalani,metro,0.021681864235055723,1,0,11.0,186.40713901059144,none,low,none,,,True,moderate
+SRR-PRGD,Perungudi,suburban,0.014184397163120567,0,0,,,low,high,high,25.0,0.04,True,moderate
+SRR-VLCY,Velachery,suburban,0.0,0,0,,,none,low,moderate,100.0,0.01,True,moderate
+SRR-AVD,Avadi,suburban,0.23682652257120343,0,0,,,none,none,none,,,False,outside coverage
+SRR-TI,Tiruninravur,suburban,0.20045367556005853,0,0,,,none,none,none,,,False,outside coverage
+SRR-CMP,Chromepet,suburban,0.20035686142069117,0,0,,,none,none,none,,,False,outside coverage
+SRR-TBM,Tambaram,suburban,0.18022852639873915,0,0,,,none,none,none,,,False,outside coverage
+SRR-PRGL,Perungalattur,suburban,0.16989417989417988,0,0,,,none,none,none,,,False,outside coverage
+SRR-TRL,Tiruvallur,suburban,0.1482753574242936,0,0,,,none,none,none,,,False,outside coverage
+SRR-KAVM,Kathivakkam,suburban,0.1448834853090172,0,0,,,none,none,none,,,False,outside coverage
+SRR-ENR,Ennore,suburban,0.132725430597771,0,0,,,none,none,none,,,False,outside coverage
+SRR-KBT,Kadambattur,suburban,0.12710007880220645,0,0,,,none,none,none,,,False,outside coverage
+SRR-AIPP,Attipattu Pudu Nagar,suburban,0.12036474164133738,0,0,,,none,none,none,,,False,outside coverage
+SRR-AIP,Attippattu,suburban,0.1078014184397163,0,0,,,none,none,none,,,False,outside coverage
+SRR-NPKM,Nandiyampakkam,suburban,0.0950354609929078,0,0,,,none,none,none,,,False,outside coverage
+SRR-TO,Tiruvalangadu,suburban,0.09498255093999775,0,0,,,none,none,none,,,False,outside coverage
+SRR-PWU,Paranur,suburban,0.08475402454125858,0,0,,,none,none,none,,,False,outside coverage
+SRR-MJR,Minjur,suburban,0.08206686930091185,0,0,,,none,none,none,,,False,outside coverage
+SRR-CGL,Chengalpattu Jn.,suburban,0.07436901947540245,0,0,,,none,none,none,,,False,outside coverage
+SRR-VDR,Vandalur,suburban,0.07271192164809186,0,0,,,none,none,none,,,False,outside coverage
+SRR-APB,Anuppambattu,suburban,0.06889564336372847,0,0,,,none,none,none,,,False,outside coverage
+SRR-AJJ,Arakkonam Jn.,suburban,0.06313520207137228,0,0,,,none,none,none,,,False,outside coverage
+SRR-UPM,Urappakkam,suburban,0.06207362377575143,0,0,,,none,none,none,,,False,outside coverage
+SRR-PON,Ponneri,suburban,0.05552178318135764,0,0,,,none,none,none,,,False,outside coverage
+SRR-TKO,Takkolam,suburban,0.052834627941010924,0,0,,,none,none,none,,,False,outside coverage
+SRR-GI,Guduvancheri,suburban,0.05146909827760891,0,0,,,none,none,none,,,False,outside coverage
+SRR-PALR,Palur,suburban,0.047604412923561865,0,0,,,none,none,none,,,False,outside coverage
+SRR-TLM,Tirusulam,suburban,0.04711246200607903,0,0,,,none,none,none,,,False,outside coverage
+SRR-TMLP,Tirumalpur,suburban,0.04334459079139931,0,0,,,none,none,none,,,False,outside coverage
+SRR-KVP,Kavaraippettai,suburban,0.04194528875379939,0,0,,,none,none,none,,,False,outside coverage
+SRR-POTI,Potheri,suburban,0.040864572779466396,0,0,,,none,none,none,,,False,outside coverage
+SRR-CJ,Kanchipuram,suburban,0.03665766070021389,0,0,,,none,none,none,,,False,outside coverage
+SRR-PV,Pallavaram,suburban,0.03434650455927051,0,0,,,none,none,none,,,False,outside coverage
+SRR-WJ,Walajabad,suburban,0.03402341551277722,0,0,,,none,none,none,,,False,outside coverage
+SRR-CJE,Kanchipuram East,suburban,0.03250365867387144,0,0,,,none,none,none,,,False,outside coverage
+SRR-CTM,Kattangulatur,suburban,0.030226274907125972,0,0,,,none,none,none,,,False,outside coverage
+SRR-GPD,Gummidipundi,suburban,0.028166160081053698,0,0,,,none,none,none,,,False,outside coverage
+CMRL-117,Airport,metro,0.023404255319148935,0,0,,,none,none,none,,,False,outside coverage
+SRR-HC,Hindu College,suburban,0.023302938196555215,0,0,,,none,none,none,,,False,outside coverage
+SRR-PYV,Palayasivaram,suburban,0.019832826747720366,0,0,,,none,none,none,,,False,outside coverage
+SRR-MMNK,Maraimalai Nagar Kamarajar,suburban,0.019486659912191825,0,0,,,none,none,none,,,False,outside coverage
+SRR-PAB,Pattabiram,suburban,0.015400202634245186,0,0,,,none,none,none,,,False,outside coverage
+SRR-ELR,Elavur,suburban,0.014184397163120567,0,0,,,none,none,none,,,False,outside coverage
+SRR-SPAM,Senji Panambakkam,suburban,0.012462006079027355,0,0,,,none,none,none,,,False,outside coverage
+SRR-MSU,Mosur,suburban,0.012360688956433637,0,0,,,none,none,none,,,False,outside coverage
+SRR-VEU,Veppampattu,suburban,0.01210739614994934,0,0,,,none,none,none,,,False,outside coverage
+SRR-TMVL,Tirumullaivayil,suburban,0.011448834853090171,0,0,,,none,none,none,,,False,outside coverage
+SRR-RDY,Reddipalayam,suburban,0.011246200607902735,0,0,,,none,none,none,,,False,outside coverage
+SRR-SKL,Singaperumalkoil,suburban,0.008747044917257682,0,0,,,none,none,none,,,False,outside coverage
+SRR-NEC,Nemilicherry Halt,suburban,0.005775075987841945,0,0,,,none,none,none,,,False,outside coverage
+SRR-ANNR,Annanur,suburban,0.002735562310030395,0,0,,,none,none,none,,,False,outside coverage
+SRR-VB,Villiyambakkam,suburban,0.00243161094224924,0,0,,,none,none,none,,,False,outside coverage
+SRR-SVR,Sevvapet Road,suburban,0.0020263424518743665,0,0,,,none,none,none,,,False,outside coverage
+SRR-PTLR,Putlur Halt,suburban,0.0019503546099290778,0,0,,,none,none,none,,,False,outside coverage
+SRR-PLMG,Puliyamangalam,suburban,0.0017561634582911176,0,0,,,none,none,none,,,False,outside coverage
+SRR-TBMS,Tambaram Sanatorium,suburban,0.0,0,0,,,none,none,none,,,False,outside coverage
+SRR-MAF,Manavur,suburban,0.0,0,0,,,none,none,none,,,False,outside coverage
+SRR-EGT,Egattur,suburban,0.0,0,0,,,none,none,none,,,False,outside coverage
+SRR-NTT,Nathapettai,suburban,0.0,0,0,,,none,none,none,,,False,outside coverage
+SRR-AKM,Arambakam,suburban,0.0,0,0,,,none,none,none,,,False,outside coverage
+SRR-PTMS,Pattabiram M Siding,suburban,0.0,0,0,,,none,none,none,,,False,outside coverage
