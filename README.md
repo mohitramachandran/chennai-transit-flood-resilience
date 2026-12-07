@@ -4,7 +4,7 @@
 
 An independent case study by Mohit Ramachandran: how exposed are Chennai's suburban rail, MRTS, metro and buses to monsoon flooding, and which stations should be protected first? It uses open data only, to test whether network-resilience methods transfer to a Global South monsoon city.
 
-📄 **[Read the case study (PDF)](docs/Chennai_transit_flood_resilience.pdf)**
+📄 **[Read the case study (PDF)](docs/casestudy.pdf)**
 
 ## Key findings
 
